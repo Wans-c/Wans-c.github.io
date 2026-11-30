@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN" data-bs-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#206bc4" />
+    <title>Tabler 工作台演示</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/css/tabler.min.css" />
+    <style>
+      .navbar-brand-image { height: 2rem; }
+      .chart-wrap { position: relative; min-height: 18rem; }
+      @media (min-width: 768px) { .page-wrapper { margin-left: 15rem; } }
+      .navbar-vertical { width: 15rem; }
+      .icon { width: 1.25rem; height: 1.25rem; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; vertical-align: middle; }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <aside class="navbar navbar-vertical navbar-expand-md navbar-light d-none d-md-flex">
+        <div class="container-fluid">
+          <h1 class="navbar-brand navbar-brand-autodark">
+            <a href="#overview" class="text-decoration-none fw-bold">Tabler <span class="text-primary">工作台</span></a>
+          </h1>
+          <div class="collapse navbar-collapse show">
+            <ul class="navbar-nav pt-lg-3">
+              <li class="nav-item active"><a class="nav-link" href="#overview"><span class="nav-link-icon"><svg class="icon"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></span><span class="nav-link-title">概览</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="#projects"><span class="nav-link-icon"><svg class="icon"><path d="M3 7h5l2 2h11v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 7V5a2 2 0 0 1 2-2h4l2 2h4"/></svg></span><span class="nav-link-title">项目</span><span class="badge bg-blue-lt ms-auto">8</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="#activity"><span class="nav-link-icon"><svg class="icon"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-5 5"/></svg></span><span class="nav-link-title">数据分析</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="#team"><span class="nav-link-icon"><svg class="icon"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="nav-link-title">团队</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="#settings"><span class="nav-link-icon"><svg class="icon"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.7 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.7-1l-1.7.7-1.4-2.4 1.4-1.1a8 8 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.7-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.7 1l1.7-.7 1.4 2.4-1.4 1.1a8 8 0 0 1 0 2z"/></svg></span><span class="nav-link-title">设置</span></a></li>
+            </ul>
+            <div class="mt-auto pt-5">
+              <div class="card card-sm"><div class="card-body"><div class="d-flex align-items-center"><span class="avatar avatar-sm bg-primary-lt">TW</span><div class="ms-2"><div class="fw-bold">工作台演示</div><div class="text-secondary small">静态前端示例</div></div></div><div class="progress progress-sm mt-3"><div class="progress-bar" style="width: 68%" role="progressbar" aria-label="演示进度"></div></div><div class="text-secondary small mt-2">展示数据 · 68%</div></div></div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <header class="navbar navbar-expand-md d-print-none">
+        <div class="container-xl">
+          <button class="navbar-toggler d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#mobile-nav" aria-controls="mobile-nav" aria-expanded="false" aria-label="切换导航"><span class="navbar-toggler-icon"></span></button>
+          <div class="navbar-nav flex-row order-md-last">
+            <div class="nav-item d-none d-md-flex me-3"><button class="btn btn-icon" id="theme-toggle" title="切换主题" aria-label="切换主题"><svg class="icon"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div>
+            <div class="nav-item dropdown"><a href="#profile" class="nav-link d-flex lh-1 text-reset p-0" data-bs-toggle="dropdown" aria-label="打开用户菜单"><span class="avatar avatar-sm bg-indigo-lt">W</span><div class="d-none d-xl-block ps-2"><div>Wans-c</div><div class="mt-1 small text-secondary">管理员</div></div></a><div class="dropdown-menu dropdown-menu-end dropdown-menu-arrow"><a class="dropdown-item" href="#profile">个人资料</a><a class="dropdown-item" href="#settings">设置</a><div class="dropdown-divider"></div><a class="dropdown-item" href="https://github.com/Wans-c/Wans-c.github.io" target="_blank" rel="noreferrer">查看 GitHub 仓库</a></div></div>
+          </div>
+          <div class="collapse navbar-collapse" id="mobile-nav"><div class="d-md-none"><ul class="navbar-nav"><li class="nav-item"><a class="nav-link" href="#overview">概览</a></li><li class="nav-item"><a class="nav-link" href="#projects">项目</a></li><li class="nav-item"><a class="nav-link" href="#activity">数据分析</a></li><li class="nav-item"><a class="nav-link" href="#team">团队</a></li><li class="nav-item"><a class="nav-link" href="#settings">设置</a></li></ul></div><div class="d-none d-md-flex"><div class="nav-item"><a href="#overview" class="nav-link">工作台</a></div></div></div>
+        </div>
+      </header>
+
+      <div class="page-wrapper">
+        <div class="page-header d-print-none"><div class="container-xl"><div class="row g-2 align-items-center"><div class="col"><div class="page-pretitle">工作区 / 概览</div><h2 class="page-title">欢迎回来，Wans-c</h2></div><div class="col-auto ms-auto d-print-none"><div class="btn-list"><button class="btn btn-outline-secondary" id="refresh-btn"><svg class="icon me-1"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9a7 7 0 0 1 11.6-2L20 12M4 12l2.8 5a7 7 0 0 0 11.6-2"/></svg>刷新示例</button><button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#newProjectModal"><svg class="icon me-1"><path d="M12 5v14M5 12h14"/></svg>新建项目</button></div></div></div></div></div>
+
+        <div class="page-body"><div class="container-xl">
+          <div class="row row-deck row-cards" id="overview">
+            <div class="col-sm-6 col-lg-3"><div class="card"><div class="card-body"><div class="d-flex align-items-center"><div class="subheader">活跃项目</div><div class="ms-auto lh-1"><span class="badge bg-green-lt">本月 +2</span></div></div><div class="h1 mb-3">8</div><div class="d-flex mb-2"><div>较上月增长</div><div class="ms-auto"><span class="text-green d-inline-flex align-items-center">33% <svg class="icon ms-1"><path d="m5 12 5-5 4 4 5-6"/><path d="M14 5h5v5"/></svg></span></div></div><div class="progress progress-sm"><div class="progress-bar bg-primary" style="width: 68%" role="progressbar" aria-label="项目目标进度"></div></div></div></div></div>
+            <div class="col-sm-6 col-lg-3"><div class="card"><div class="card-body"><div class="subheader">本月任务</div><div class="d-flex align-items-baseline"><div class="h1 mb-0 me-2">124</div><div class="text-green">+12%</div></div><div class="text-secondary mt-3">已完成 <strong>96</strong> 项任务</div><div class="progress progress-sm mt-2"><div class="progress-bar bg-green" style="width: 77%" role="progressbar" aria-label="任务完成度"></div></div></div></div></div>
+            <div class="col-sm-6 col-lg-3"><div class="card"><div class="card-body"><div class="subheader">团队成员</div><div class="d-flex align-items-baseline"><div class="h1 mb-0 me-2">12</div><div class="text-secondary">位成员</div></div><div class="avatar-list avatar-list-stacked mt-3"><span class="avatar avatar-sm bg-blue-lt">林</span><span class="avatar avatar-sm bg-purple-lt">陈</span><span class="avatar avatar-sm bg-orange-lt">王</span><span class="avatar avatar-sm bg-green-lt">李</span><span class="avatar avatar-sm">+8</span></div></div></div></div>
+            <div class="col-sm-6 col-lg-3"><div class="card"><div class="card-body"><div class="subheader">交付准时率</div><div class="d-flex align-items-baseline"><div class="h1 mb-0 me-2">94.8%</div><div class="text-green">+2.4%</div></div><div class="text-secondary mt-3">目标 90% · 状态良好</div><div class="progress progress-sm mt-2"><div class="progress-bar bg-green" style="width: 95%" role="progressbar" aria-label="准时率"></div></div></div></div></div>
+
+            <div class="col-lg-8" id="activity"><div class="card"><div class="card-header"><div><h3 class="card-title">任务完成情况</h3><div class="text-secondary">近 7 个月的示例数据</div></div><div class="card-actions"><span class="badge bg-primary-lt">演示数据</span></div></div><div class="card-body"><div class="chart-wrap"><canvas id="activity-chart" aria-label="任务完成情况图表" role="img"></canvas></div></div></div></div>
+            <div class="col-lg-4" id="team"><div class="card"><div class="card-header"><h3 class="card-title">近期动态</h3><div class="card-actions"><a href="#activity">查看全部</a></div></div><div class="list-group list-group-flush list-group-hoverable"><div class="list-group-item"><div class="row align-items-center"><div class="col-auto"><span class="avatar bg-blue-lt">林</span></div><div class="col text-truncate"><a href="#projects" class="text-reset d-block">林晓更新了项目进度</a><div class="d-block text-secondary text-truncate mt-n1">官网改版 · 10 分钟前</div></div><div class="col-auto"><span class="status-dot status-dot-animated bg-green d-block"></span></div></div></div><div class="list-group-item"><div class="row align-items-center"><div class="col-auto"><span class="avatar bg-purple-lt">陈</span></div><div class="col text-truncate"><a href="#projects" class="text-reset d-block">陈晨完成了一个任务</a><div class="d-block text-secondary text-truncate mt-n1">设计系统 · 1 小时前</div></div><div class="col-auto"><span class="status-dot bg-blue d-block"></span></div></div></div><div class="list-group-item"><div class="row align-items-center"><div class="col-auto"><span class="avatar bg-orange-lt">王</span></div><div class="col text-truncate"><a href="#projects" class="text-reset d-block">王宁创建了新项目</a><div class="d-block text-secondary text-truncate mt-n1">移动端体验优化 · 3 小时前</div></div><div class="col-auto"><span class="status-dot bg-yellow d-block"></span></div></div></div><div class="list-group-item"><div class="row align-items-center"><div class="col-auto"><span class="avatar bg-green-lt">李</span></div><div class="col text-truncate"><a href="#projects" class="text-reset d-block">李悦评论了设计稿</a><div class="d-block text-secondary text-truncate mt-n1">品牌视觉升级 · 昨天</div></div></div></div></div></div></div>
+
+            <div class="col-12" id="projects"><div class="card"><div class="card-header"><h3 class="card-title">项目列表</h3><div class="card-actions"><a href="#projects" id="all-projects">查看全部</a></div></div><div class="table-responsive"><table class="table table-vcenter card-table"><thead><tr><th>项目名称</th><th>负责人</th><th>状态</th><th>进度</th><th>截止日期</th><th class="w-1"></th></tr></thead><tbody id="project-list"><tr><td><div class="d-flex py-1 align-items-center"><span class="avatar avatar-sm me-2 bg-azure-lt">官</span><div class="flex-fill"><div class="font-weight-medium">官网改版</div><div class="text-secondary">品牌与产品官网重构</div></div></div></td><td class="text-secondary">林晓</td><td><span class="badge bg-green-lt">进行中</span></td><td><div class="row align-items-center"><div class="col-8"><div class="progress progress-sm"><div class="progress-bar" style="width:72%"></div></div></div><div class="col-4 text-secondary">72%</div></div></td><td class="text-secondary">2026-12-18</td><td><a href="#projects" class="text-secondary">···</a></td></tr><tr><td><div class="d-flex py-1 align-items-center"><span class="avatar avatar-sm me-2 bg-purple-lt">设</span><div class="flex-fill"><div class="font-weight-medium">设计系统</div><div class="text-secondary">组件规范与设计资产</div></div></div></td><td class="text-secondary">陈晨</td><td><span class="badge bg-blue-lt">评审中</span></td><td><div class="row align-items-center"><div class="col-8"><div class="progress progress-sm"><div class="progress-bar bg-blue" style="width:88%"></div></div></div><div class="col-4 text-secondary">88%</div></div></td><td class="text-secondary">2026-12-05</td><td><a href="#projects" class="text-secondary">···</a></td></tr><tr><td><div class="d-flex py-1 align-items-center"><span class="avatar avatar-sm me-2 bg-orange-lt">移</span><div class="flex-fill"><div class="font-weight-medium">移动端体验优化</div><div class="text-secondary">提升移动端使用体验</div></div></div></td><td class="text-secondary">王宁</td><td><span class="badge bg-yellow-lt">计划中</span></td><td><div class="row align-items-center"><div class="col-8"><div class="progress progress-sm"><div class="progress-bar bg-yellow" style="width:24%"></div></div></div><div class="col-4 text-secondary">24%</div></div></td><td class="text-secondary">2027-01-12</td><td><a href="#projects" class="text-secondary">···</a></td></tr><tr><td><div class="d-flex py-1 align-items-center"><span class="avatar avatar-sm me-2 bg-green-lt">品</span><div class="flex-fill"><div class="font-weight-medium">品牌视觉升级</div><div class="text-secondary">统一产品视觉语言</div></div></div></td><td class="text-secondary">李悦</td><td><span class="badge bg-secondary-lt">已完成</span></td><td><div class="row align-items-center"><div class="col-8"><div class="progress progress-sm"><div class="progress-bar bg-green" style="width:100%"></div></div></div><div class="col-4 text-secondary">100%</div></div></td><td class="text-secondary">2026-11-25</td><td><a href="#projects" class="text-secondary">···</a></td></tr></tbody></table></div><div class="card-footer d-flex align-items-center"><p class="m-0 text-secondary">��示 <span>1</span> 到 <span>4</span> 项，共 <span>8</span> 个项目</p><ul class="pagination m-0 ms-auto"><li class="page-item disabled"><a class="page-link" href="#projects" tabindex="-1" aria-disabled="true">上一页</a></li><li class="page-item active"><a class="page-link" href="#projects">1</a></li><li class="page-item"><a class="page-link" href="#projects">2</a></li><li class="page-item"><a class="page-link" href="#projects">下一页</a></li></ul></div></div></div>
+          </div>
+        </div></div>
+        <footer class="footer footer-transparent d-print-none"><div class="container-xl"><div class="row text-center align-items-center"><div class="col-12"><span class="text-secondary">Tabler 工作台 UI 演示 · 静态示例数据 · <a href="https://tabler.io" target="_blank" rel="noreferrer">Tabler</a></span></div></div></div></footer>
+      </div>
+    </div>
+
+    <div class="modal modal-blur fade" id="newProjectModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">新建项目</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="关闭"></button></div><div class="modal-body"><label class="form-label">项目名称</label><input id="new-project-name" type="text" class="form-control" placeholder="例如：产品体验升级" /><div class="form-hint">这是纯前端演示，提交只会在当前页面添加一行示例项目，不会保存到服务器。</div></div><div class="modal-footer"><button type="button" class="btn me-auto" data-bs-dismiss="modal">取消</button><button type="button" class="btn btn-primary" id="create-project">创建项目</button></div></div></div></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tabler/core@latest/dist/js/tabler.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+    <script>
+      const chartCanvas = document.getElementById('activity-chart');
+      if (chartCanvas && window.Chart) {
+        new Chart(chartCanvas, {
+          type: 'bar',
+          data: {
+            labels: ['6月', '7月', '8月', '9月', '10月', '11月', '12月'],
+            datasets: [
+              { label: '已完成', data: [32, 45, 39, 58, 52, 70, 82], backgroundColor: '#206bc4', borderRadius: 4, maxBarThickness: 26 },
+              { label: '新增任务', data: [38, 51, 46, 62, 59, 76, 91], backgroundColor: 'rgba(32,107,196,.18)', borderRadius: 4, maxBarThickness: 26 },
+            ],
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { intersect: false, mode: 'index' },
+            plugins: { legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 7, boxHeight: 7 } } },
+            scales: { x: { grid: { display: false } }, y: { beginAtZero: true, ticks: { precision: 0 }, grid: { color: 'rgba(98,105,118,.12)' } } },
+          },
+        });
+      }
+
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        const root = document.documentElement;
+        root.setAttribute('data-bs-theme', root.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark');
+      });
+
+      document.getElementById('refresh-btn').addEventListener('click', (event) => {
+        const button = event.currentTarget;
+        button.disabled = true;
+        const original = button.innerHTML;
+        button.innerHTML = '已刷新示例';
+        window.setTimeout(() => { button.disabled = false; button.innerHTML = original; }, 1200);
+      });
+
+      document.getElementById('create-project').addEventListener('click', () => {
+        const input = document.getElementById('new-project-name');
+        const name = input.value.trim();
+        if (!name) { input.focus(); return; }
+        const row = document.createElement('tr');
+        row.innerHTML = `<td><div class="d-flex py-1 align-items-center"><span class="avatar avatar-sm me-2 bg-cyan-lt">新</span><div class="flex-fill"><div class="font-weight-medium"></div><div class="text-secondary">新建的演示项目</div></div></div></td><td class="text-secondary">Wans-c</td><td><span class="badge bg-yellow-lt">计划中</span></td><td><div class="row align-items-center"><div class="col-8"><div class="progress progress-sm"><div class="progress-bar bg-yellow" style="width:0%"></div></div></div><div class="col-4 text-secondary">0%</div></div></td><td class="text-secondary">待定</td><td><a href="#projects" class="text-secondary">···</a></td>`;
+        row.querySelector('.font-weight-medium').textContent = name;
+        document.getElementById('project-list').prepend(row);
+        input.value = '';
+        bootstrap.Modal.getOrCreateInstance(document.getElementById('newProjectModal')).hide();
+      });
+    </script>
+  </body>
+</html>
