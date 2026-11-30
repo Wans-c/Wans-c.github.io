@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>TW Elements · GitHub Pages 演示</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com/3.3.0"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          fontFamily: { sans: ["Roboto", "sans-serif"] },
+        },
+        corePlugins: { preflight: false },
+      };
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tw-elements@2.0.0/css/tw-elements.min.css" />
+  </head>
+  <body class="min-h-screen bg-slate-950 font-sans text-slate-100">
+    <header class="border-b border-white/10 bg-slate-950/90">
+      <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5" aria-label="主导航">
+        <a class="text-lg font-bold tracking-tight text-white" href="#top">TW Elements <span class="text-cyan-400">Demo</span></a>
+        <div class="flex items-center gap-5 text-sm text-slate-300">
+          <a class="transition hover:text-white" href="#features">组件</a>
+          <a class="transition hover:text-white" href="https://tw-elements.com/docs/standard/getting-started/quick-start/" target="_blank" rel="noreferrer">文档 ↗</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top" class="mx-auto max-w-6xl px-6">
+      <section class="grid gap-12 py-20 md:grid-cols-[1.2fr_0.8fr] md:items-center md:py-28">
+        <div>
+          <p class="mb-5 inline-flex rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 text-sm text-cyan-200">Tailwind CSS · 交互组件演示</p>
+          <h1 class="max-w-3xl text-4xl font-bold leading-tight tracking-tight text-white md:text-6xl">把常用界面组件，<span class="text-cyan-400">快速搭起来。</span></h1>
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-300">这是部署在 GitHub Pages 上的轻量演示页，展示 TW Elements 的下拉菜单、模态框、标签页和轮播组件。它是静态前端示例，不包含后端服务。</p>
+          <div class="mt-9 flex flex-wrap gap-4">
+            <button type="button" class="rounded-lg bg-cyan-400 px-5 py-3 font-medium text-slate-950 transition hover:bg-cyan-300" data-twe-toggle="modal" data-twe-target="#demoModal">打开模态框</button>
+            <a class="rounded-lg border border-white/20 px-5 py-3 font-medium text-white transition hover:border-cyan-300 hover:text-cyan-200" href="#features">浏览组件</a>
+          </div>
+          <p class="mt-5 text-sm text-slate-500">交互由 TW Elements 提供；页面样式使用 Tailwind CSS。</p>
+        </div>
+
+        <div class="rounded-3xl border border-white/10 bg-white/[0.04] p-6 shadow-2xl shadow-cyan-950/30 md:p-8">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-sm text-slate-400">快速操作</p>
+              <h2 class="mt-1 text-xl font-semibold text-white">下拉菜单</h2>
+            </div>
+            <span class="rounded-full bg-emerald-400/10 px-3 py-1 text-xs text-emerald-300">交互组件</span>
+          </div>
+          <p class="mt-4 leading-7 text-slate-300">点击按钮打开菜单。TW Elements 还支持键盘操作和菜单定位。</p>
+          <div class="relative mt-6">
+            <button class="inline-flex items-center gap-2 rounded-lg bg-white px-4 py-3 font-medium text-slate-900 hover:bg-slate-200" type="button" data-twe-dropdown-toggle-ref>
+              选择一个选项 <span aria-hidden="true">⌄</span>
+            </button>
+            <ul class="absolute z-20 mt-2 hidden min-w-48 list-none rounded-lg bg-white py-2 text-slate-800 shadow-xl" data-twe-dropdown-menu-ref>
+              <li><a class="block px-4 py-2 hover:bg-slate-100" href="#features" data-twe-dropdown-item-ref>查看组件卡片</a></li>
+              <li><a class="block px-4 py-2 hover:bg-slate-100" href="https://tw-elements.com/" target="_blank" rel="noreferrer" data-twe-dropdown-item-ref>TW Elements 官网 ↗</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="border-t border-white/10 py-16 md:py-20">
+        <div class="mb-9 flex flex-wrap items-end justify-between gap-4">
+          <div><p class="text-sm font-medium uppercase tracking-[0.2em] text-cyan-300">组件示例</p><h2 class="mt-2 text-3xl font-bold text-white">开箱即用的交互</h2></div>
+          <p class="max-w-xl text-slate-400">适用于静态页面、原型和前端项目。下面的标签页可以切换内容。</p>
+        </div>
+
+        <div class="mb-8 flex flex-wrap gap-2 border-b border-white/10" role="tablist">
+          <button class="rounded-t-lg border-b-2 border-cyan-400 px-5 py-3 font-medium text-cyan-200" role="tab" aria-selected="true" data-twe-toggle="tab" data-twe-target="#tab-one">组件</button>
+          <button class="rounded-t-lg border-b-2 border-transparent px-5 py-3 text-slate-400 hover:text-white" role="tab" aria-selected="false" data-twe-toggle="tab" data-twe-target="#tab-two">使用场景</button>
+        </div>
+        <div>
+          <div id="tab-one" role="tabpanel" class="grid gap-5 md:grid-cols-3">
+            <article class="rounded-2xl border border-white/10 bg-white/[0.04] p-6"><span class="text-2xl">⌄</span><h3 class="mt-4 text-lg font-semibold text-white">Dropdown</h3><p class="mt-2 leading-7 text-slate-400">菜单展开、自动定位及常用键盘操作。</p></article>
+            <article class="rounded-2xl border border-white/10 bg-white/[0.04] p-6"><span class="text-2xl">▣</span><h3 class="mt-4 text-lg font-semibold text-white">Modal</h3><p class="mt-2 leading-7 text-slate-400">弹窗、遮罩层、焦点管理和关闭交互。</p></article>
+            <article class="rounded-2xl border border-white/10 bg-white/[0.04] p-6"><span class="text-2xl">◫</span><h3 class="mt-4 text-lg font-semibold text-white">Tabs</h3><p class="mt-2 leading-7 text-slate-400">在同一页面区域内切换不同内容面板。</p></article>
+          </div>
+          <div id="tab-two" role="tabpanel" class="hidden rounded-2xl border border-white/10 bg-white/[0.04] p-7">
+            <h3 class="text-xl font-semibold text-white">适合快速验证前端体验</h3>
+            <p class="mt-3 max-w-3xl leading-7 text-slate-300">可用来搭建作品集、产品介绍页、活动页面或静态原型。GitHub Pages 只托管 HTML、CSS、JavaScript 等静态文件；登录、数据库、表单处理等后端能力需要接入其他服务。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-16 rounded-3xl border border-cyan-300/20 bg-gradient-to-br from-cyan-400/10 to-indigo-500/10 p-8 md:mb-24 md:p-12">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-center">
+          <div><p class="text-sm text-cyan-200">下一步</p><h2 class="mt-2 text-2xl font-bold text-white">将示例组件改成你的页面</h2><p class="mt-3 max-w-2xl leading-7 text-slate-300">当前 demo 通过 CDN 引入库，便于快速预览。生产项目建议使用 npm 和 Tailwind 构建流程，并检查许可证及组件依赖。</p></div>
+          <a class="shrink-0 rounded-lg bg-white px-5 py-3 text-center font-medium text-slate-900 hover:bg-slate-200" href="https://tw-elements.com/docs/standard/getting-started/quick-start/" target="_blank" rel="noreferrer">查看快速开始 ↗</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 px-6 py-7 text-center text-sm text-slate-500">TW Elements 演示页 · 托管于 GitHub Pages</footer>
+
+    <div data-twe-modal-init class="fixed left-0 top-0 z-[1055] hidden h-full w-full overflow-y-auto overflow-x-hidden outline-none" id="demoModal" tabindex="-1" aria-labelledby="demoModalTitle" aria-hidden="true">
+      <div data-twe-modal-dialog-ref class="pointer-events-none relative flex min-h-[calc(100%-1rem)] w-auto translate-y-[-50px] items-center opacity-0 transition-all duration-300 ease-in-out sm:mx-auto sm:mt-7 sm:min-h-[calc(100%-3.5rem)] sm:max-w-lg">
+        <div class="pointer-events-auto relative flex w-full flex-col rounded-xl border border-slate-200 bg-white bg-clip-padding text-slate-800 shadow-xl outline-none">
+          <div class="flex items-center justify-between border-b border-slate-200 p-5"><h2 id="demoModalTitle" class="text-xl font-semibold">模态框组件</h2><button type="button" class="rounded p-1 text-2xl leading-none text-slate-500 hover:text-slate-900" data-twe-modal-dismiss aria-label="关闭">×</button></div>
+          <div data-twe-modal-body-ref class="relative p-5"><p class="leading-7">这个弹窗由 TW Elements 的 Modal 组件控制。可点击遮罩、按 Escape 或点击关闭按钮退出。</p></div>
+          <div class="flex justify-end border-t border-slate-200 p-4"><button type="button" class="rounded-lg bg-slate-900 px-4 py-2 text-white hover:bg-slate-700" data-twe-modal-dismiss>知道了</button></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/tw-elements@2.0.0/js/tw-elements.umd.min.js"></script>
+  </body>
+</html>
